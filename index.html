@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayan Younes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Snow Container -->
+    <div id="snow-container"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#home">
+                <img src="img/MylogoH.png" alt="Logo" class="logo-img">
+            </a>
+        </div>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="greeting">Hi, I'm Hayan Younes</span>
+                <span id="typing-text" class="typing"></span>
+            </h1>
+            <p class="hero-desc">
+                Passionate Backend Developer specializing in Node.js &amp; MERN Stack. 
+                Building scalable APIs, secure systems, and seamless digital experiences.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="CV-update.pdf" class="btn btn-secondary" download>
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/Hayan-eng/" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://wa.me/963998471663" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <div class="hero-image">
+            <div class="profile-card">
+                <div class="card-glow"></div>
+                <div class="img-wrapper">
+                    <img src="img/1.jpg" alt="Hayan Younes - Backend Developer" onerror="this.src='https://via.placeholder.com/320x380/1a1a2e/ffffff?text=Hayan+Younes'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="section-header">
+            <h2 class="section-title">About Me</h2>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="about-container">
+            <div class="about-image-side">
+                <div class="about-img-card">
+                    <img src="img/2.jpeg" alt="Hayan Younes">
+                </div>
+            </div>
+
+            <div class="about-text-side">
+                <p class="about-description">
+                    Hi there! I'm <strong>Hayan</strong>, a passionate Backend Developer with hands-on experience 
+                    creating robust server-side applications. I specialize in building RESTful APIs, 
+                    handling authentication, managing databases, and ensuring system performance &amp; security.
+                </p>
+                <p class="about-description">
+                    Currently focused on growing in TypeScript, NestJS, and advanced backend architectures 
+                    while applying clean code principles and collaborative development practices.
+                </p>
+
+                <div class="about-info-grid">
+                    <div class="info-column">
+                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="info-item">
+                            <div class="info-details">
+                                <p class="item-title">Bachelor's in Information Technology Engineering</p>
+                                <p class="item-sub">Syria - Tartus | 2020 – 2025</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-details">
+                                <p class="item-title">Bytes4Future Program</p>
+                                <p class="item-sub">MERN Stack Intensive | Feb – Jun 2026</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-column">
+                        <h3><i class="fas fa-briefcase"></i> Experience Focus</h3>
+
+                        <div class="focus-item">
+                            <div class="focus-top">
+                                <p class="item-title">Node.js &amp; Express</p>
+                                <span class="focus-badge">Primary Stack</span>
+                            </div>
+                            <p class="focus-note">REST APIs, RBAC, JWT auth &amp; production deployments</p>
+                        </div>
+
+                        <div class="focus-item">
+                            <div class="focus-top">
+                                <p class="item-title">MongoDB &amp; Databases</p>
+                                <span class="focus-badge">Core Systems</span>
+                            </div>
+                            <p class="focus-note">Schema modeling, indexing, aggregation &amp; MySQL integration</p>
+                        </div>
+
+                        <div class="focus-item">
+                            <div class="focus-top">
+                                <p class="item-title">Django / Python</p>
+                                <span class="focus-badge">Backend</span>
+                            </div>
+                            <p class="focus-note">Service scripting, ORM workflows &amp; backend tooling</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-area" id="skills">
+        <div class="section-header">
+            <h2 class="section-title">My Skills</h2>
+            <div class="title-underline"></div>
+            <p class="skills-intro">
+                A diverse set of technical skills to deliver complete backend solutions from concept to deployment.
+            </p>
+        </div>
+
+        <div class="skills-cards-container">
+            <div class="skill-card">
+                <div class="card-header">
+                    <div class="skill-icon-box box-purple">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="skill-card-title">Backend Development</h3>
+                </div>
+                <p class="skill-card-text">
+                    Building scalable server-side applications, RESTful APIs, authentication systems, and clean architecture with Node.js &amp; Express.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="card-header">
+                    <div class="skill-icon-box box-blue">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="skill-card-title">Databases</h3>
+                </div>
+                <p class="skill-card-text">
+                    Designing and managing MongoDB &amp; MySQL databases, data modeling, queries optimization, and efficient data retrieval.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="card-header">
+                    <div class="skill-icon-box box-green">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3 class="skill-card-title">APIs &amp; Integration</h3>
+                </div>
+                <p class="skill-card-text">
+                    Creating secure RESTful APIs, handling authentication (JWT), third-party integrations, and seamless frontend-backend communication.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Tools -->
+    <section class="tech-tools-section" id="tools">
+        <div class="section-header">
+            <h2 class="section-title">Technologies &amp; Tools</h2>
+            <div class="title-underline"></div>
+        </div>
+
+        <div class="tech-tags-container">
+            <div class="tech-tag"><i class="fab fa-node-js"></i> Node.js</div>
+            <div class="tech-tag"><i class="fab fa-js"></i> JavaScript</div>
+            <div class="tech-tag"><i class="fab fa-python"></i> Python</div>
+            <div class="tech-tag"><i class="fas fa-server"></i> Express.js</div>
+            <div class="tech-tag"><i class="fas fa-leaf"></i> MongoDB</div>
+            <div class="tech-tag"><i class="fas fa-database"></i> MySQL</div>
+            <div class="tech-tag"><i class="fab fa-react"></i> React</div>
+            <div class="tech-tag"><i class="fab fa-docker"></i> Docker</div>
+            <div class="tech-tag"><i class="fab fa-git-alt"></i> Git &amp; GitHub</div>
+            <div class="tech-tag"><i class="fas fa-code"></i> REST API</div>
+            <div class="tech-tag"><i class="fab fa-html5"></i> HTML/CSS</div>
+            <div class="tech-tag"><i class="fas fa-shield-alt"></i> JWT Auth</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="portfolio-section" id="projects">
+        <div class="section-header">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="title-underline"></div>
+            <p class="portfolio-subtitle">
+                Take a look at some of my recent work. Each project represents a unique challenge and a comprehensive solution.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Fatima Concrete -->
+            <div class="project-card">
+                <div class="project-img-box">
+                    <img src="img/conc.png" alt="Fatima Concrete" onerror="this.src='https://via.placeholder.com/600x340/0f172a/38bdf8?text=Fatima+Concrete'">
+                    <div class="project-overlay">
+                        <a href="https://fatimaconcrete.com/" target="_blank" class="overlay-btn">Live Demo</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Fatima Concrete – E-Commerce</h3>
+                    <p>Responsive e-commerce platform with product catalog, cart, order management, admin dashboard, Docker deployment, HTTPS &amp; SEO features.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                        <span>Docker</span>
+                    </div>
+                    <a href="https://fatimaconcrete.com/" target="_blank" class="case-study-link">
+                        View Live <span>→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- SportZone -->
+            <div class="project-card">
+                <div class="project-img-box">
+                    <img src="img/image3.png" alt="SportZone Dashboard" onerror="this.src='https://via.placeholder.com/600x340/0f172a/22c55e?text=SportZone'">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Hayan-eng/sportzone-dashboard" target="_blank" class="overlay-btn">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>SportZone Dashboard</h3>
+                    <p>Complete admin dashboard for managing sports facilities, products, match predictions, and users with role-based authentication.</p>
+                    <div class="project-tags">
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <a href="https://github.com/Hayan-eng/sportzone-dashboard" target="_blank" class="case-study-link">
+                        View on GitHub <span>→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Astronyx -->
+            <div class="project-card">
+                <div class="project-img-box">
+                    <img src="img/image4.png" alt="Astronyx Dashboard" onerror="this.src='https://via.placeholder.com/600x340/0f172a/a78bfa?text=Astronyx'">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Hayan-eng/Astronyx_Dashboard" target="_blank" class="overlay-btn">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Astronyx Dashboard</h3>
+                    <p>E-commerce platform specializing in video games, consoles, and gaming accessories with product management and user sessions.</p>
+                    <div class="project-tags">
+                        <span>Node.js</span>
+                        <span>React</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <a href="https://github.com/Hayan-eng/Astronyx_Dashboard" target="_blank" class="case-study-link">
+                        View on GitHub <span>→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ask The Technician -->
+            <div class="project-card">
+                <div class="project-img-box">
+                    <img src="img/image1.jpg" alt="Ask The Technician" onerror="this.src='https://via.placeholder.com/600x340/0f172a/f97316?text=Ask+Technician'">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Hayan-eng/AskTheTechnician" target="_blank" class="overlay-btn">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Ask The Technician App</h3>
+                    <p>Helpdesk mobile application connecting users with specialized technicians. Real-time communication and ticket management.</p>
+                    <div class="project-tags">
+                        <span>React Native</span>
+                        <span>Appwrite</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="https://github.com/Hayan-eng/AskTheTechnician" target="_blank" class="case-study-link">
+                        View on GitHub <span>→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mazica -->
+            <div class="project-card">
+                <div class="project-img-box">
+                    <img src="img/image2.png" alt="Mazica Dashboard" onerror="this.src='https://via.placeholder.com/600x340/0f172a/ec4899?text=Mazica'">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Hayan-eng/mazeca-dashboard.git" target="_blank" class="overlay-btn">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Mazica Dashboard</h3>
+                    <p>Modern React web application with clean UI, responsive design, and efficient data handling using JSON.</p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>JavaScript</span>
+                        <span>JSON</span>
+                    </div>
+                    <a href="https://github.com/Hayan-eng/mazeca-dashboard.git" target="_blank" class="case-study-link">
+                        View on GitHub <span>→</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Event Management -->
+            <div class="project-card">
+                <div class="project-img-box">
+                    <img src="img/back.jpg" alt="Event Management" onerror="this.src='https://via.placeholder.com/600x340/0f172a/14b8a6?text=Event+System'">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Hayan-eng/" target="_blank" class="overlay-btn">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Event Management System</h3>
+                    <p>Platform with role-based authentication (User/Organizer/Admin), event creation, registration tracking, and automated seat management.</p>
+                    <div class="project-tags">
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                        <span>JWT</span>
+                    </div>
+                    <a href="https://github.com/Hayan-eng/" target="_blank" class="case-study-link">
+                        View on GitHub <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="all-projects-wrapper">
+            <a href="https://github.com/Hayan-eng/" target="_blank" class="btn btn-primary">View All Projects on GitHub</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-area" id="contact">
+        <div class="section-header">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="title-underline"></div>
+            <p class="contact-description">
+                Have a project in mind or want to discuss a potential collaboration? I'd love to hear from you!
+            </p>
+        </div>
+
+        <div class="contact-wrapper">
+            <div class="contact-info-card">
+                <div class="info-details-box">
+                    <div class="contact-method">
+                        <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hayanyounes417@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+963 998-471-663</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Syria - Tartus</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-connect">
+                    <h4>Connect with me:</h4>
+                    <div class="social-icons-list">
+                        <a href="https://wa.me/963998471663" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://github.com/Hayan-eng/" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <form id="contact-form" action="https://formspree.io/f/mljnabzk" method="POST">
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What do you need?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me more about your project or question..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-send">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    <p class="form-note">Messages will be sent directly to my email.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p class="footer-eng-name">&lt;/ Eng. Hayan Younes &gt;</p>
+            <p class="footer-quote">"First, solve the problem. Then, write the code."</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
